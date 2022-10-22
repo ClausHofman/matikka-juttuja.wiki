@@ -1,0 +1,2 @@
+#### Order of operations
+The order of operations can be remembered by the acronym PEMDAS, which stands for: parentheses, exponents, multiplication and division from left to right, and addition and subtraction from left to right.
